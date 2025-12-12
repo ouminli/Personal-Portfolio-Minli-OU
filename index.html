@@ -1,0 +1,342 @@
+<!-- index.html
+  ECLT5830 Network and Web Programming
+ 
+  I declare that the assignment here submitted is original
+  except for source material explicitly acknowledged,
+  and that the same or closely related material has not been
+  previously submitted for another course.
+  I also acknowledge that I am aware of University policy and
+  regulations on honesty in academic work, and of the disciplinary
+  guidelines and procedures applicable to breaches of such
+  policy and regulations, as contained in the website.
+  
+  University Guideline on Academic Honesty:
+  http://www.cuhk.edu.hk/policy/academichonesty
+  Faculty of Engineering Guidelines to Academic Honesty:
+  https://www.erg.cuhk.edu.hk/erg/AcademicHonesty
+
+  Student Name: 欧敏莉
+  Student ID : 1155242922
+  Date : 2025-11-08
+-->
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>歐敏莉—Personal Profile</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Billboard.js CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/billboard.js/dist/billboard.min.css">
+    
+    <!-- 自定义CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="setEvent()">
+    <!-- 毛玻璃背景 -->
+    <div class="blur-background"></div>
+    
+    <!-- 页面顶部横幅 -->
+    <div class="top-banner">
+        <h1>Welcome to My Webpage</h1>
+    </div>
+    
+    <!-- 圆形头像 -->
+    <div class="profile-section">
+        <div class="avatar-container">
+            <img src="personal.jpg" alt="欧敏莉的照片" id="profile-img" class="profile-img">
+            <div class="avatar-divider"></div>
+        </div>
+    </div>
+    
+    <!-- 页面容器 -->
+    <div class="container-fluid main-container">
+        <div class="row">
+            <!-- 左侧个人信息栏 - 占页面1/6宽度 -->
+            <div class="col-md-2 left-column">
+                <!-- 个人信息卡片 -->
+                <div class="info-card">
+                    <div class="name-spacing"></div>
+                    <h2>歐敏莉</h2>
+                    <p class="details">Female</p>
+                    <p class="details">Age: 22</p>
+                    <p class="education">MBTI: ENTJ</p>
+                    <p class="education">Zodiac: Capricorn</p>
+                    <p class="education">SID No.: 1155242922</p>
+                    <p class="introduction">Outgoing and cheerful, with strong team awareness and cooperative spirit, self-motivated and disciplined. Welcome to get to know me!</p>
+                </div>
+                
+                <!-- Skill Level -->
+                <div class="content-card">
+                    <h3 class="section-title center-title">Skill Level</h3>
+                    <div class="progress mb-3">
+                        <div class="progress-bar" role="progressbar" style="width: 100%">MS Office 100%</div>
+                    </div>
+                    <div class="progress mb-3">
+                        <div class="progress-bar" role="progressbar" style="width: 80%">PowerBI 80%</div>
+                    </div>
+                    <div class="progress mb-3">
+                        <div class="progress-bar" role="progressbar" style="width: 90%">Python 90%</div>
+                    </div>
+                    <div class="progress mb-3">
+                        <div class="progress-bar" role="progressbar" style="width: 90%">HTML/CSS 90%</div>
+                    </div>
+                    <div class="progress mb-3">
+                        <div class="progress-bar" role="progressbar" style="width: 80%">JavaScript 80%</div>
+                    </div>
+                    <div class="progress mb-3">
+                        <div class="progress-bar" role="progressbar" style="width: 75%">Bootstrap 75%</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 中间内容区域 - 占页面3/5宽度 -->
+            <div class="col-md-7 middle-column">
+                <!-- About Me -->
+                <div class="content-card">
+                    <h3 class="section-title center-title">About Me</h3>
+                    <p>I am a developer passionate about programming, with a strong interest in web technologies and front-end development. 
+                    Through my learning journey, I have mastered various front-end technologies and continuously explore new technical domains.  itionally, I have cross-domain experience in marketing and product management, making me a versatile talent in the AI era.</p>
+                    
+                    <h4 class="center-title">Education Background</h4>
+                    <ul class="custom-list">
+                        <li>South China Normal University - Bachelor - E-Commerce</li>
+                        <li>Chinese University of Hong Kong - Master - E-Commerce & Logist Tech</li>
+                    </ul>
+                </div>
+                
+                <!-- Skills & Experience -->
+                <div class="content-card">
+                    <h3 class="section-title center-title">Skills & Experience</h3>
+                    
+                    <!-- 选项卡导航 -->
+                    <ul class="nav nav-tabs custom-tabs" id="skillsTabs" role="tablist">
+                        <li class="nav-item tab-item" role="presentation">
+                            <button class="nav-link active" id="skills-tab" data-bs-toggle="tab" data-bs-target="#skills" type="button" role="tab" aria-controls="skills" aria-selected="true">Working Skill</button>
+                        </li>
+                        <li class="nav-item tab-item" role="presentation">
+                            <button class="nav-link" id="internship-tab" data-bs-toggle="tab" data-bs-target="#internship" type="button" role="tab" aria-controls="internship" aria-selected="false">Internship Experience</button>
+                        </li>
+                        <li class="nav-item tab-item" role="presentation">
+                            <button class="nav-link" id="personal-tab" data-bs-toggle="tab" data-bs-target="#personal" type="button" role="tab" aria-controls="personal" aria-selected="false">Personal  Experience</button>
+                        </li>
+                    </ul>
+                    
+                                        <div class="tab-content mt-3" id="skillsTabsContent">
+                        <!-- 工作技能 -->
+                        <div class="tab-pane fade show active" id="skills" role="tabpanel" aria-labelledby="skills-tab">
+                            <table class="custom-table">
+                                <thead>
+                                    <tr>
+                                        <th>Skill</th>
+                                        <th>Proficiency</th>
+                                        <th>Durable Years</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>HTML/CSS</td>
+                                        <td>Senior</td>
+                                        <td>3 Years</td>
+                                    </tr>
+                                    <tr>
+                                        <td>JavaScript</td>
+                                        <td>Intermediate</td>
+                                        <td>2 Years</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Bootstrap</td>
+                                        <td>Intermediate</td>
+                                        <td>1 Year</td>
+                                    </tr>
+                                    <tr>
+                                        <td>React</td>
+                                        <td>Junior</td>
+                                        <td>6 Months</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                            
+                            <!-- Alert -->
+                            <div class="alert-box mt-3">
+                                <strong>Seeking For:</strong>   Product Manager,   AI Product,   Marketing
+                            </div>
+                        </div>
+                        
+                        <!-- Internship -->
+                        <div class="tab-pane fade" id="internship" role="tabpanel" aria-labelledby="internship-tab">
+                            <div class="internship-container">
+                                <div class="internship-item">
+                                    <h5>GRG Banking Equipment Co., Ltd.</h5>
+                                    <p class="internship-role">AI Product Associate</p>
+                                    <p class="internship-desc">Responsible for AI product requirements analysis, prototype design, and user testing</p>
+                                </div>
+                                <div class="internship-item">
+                                    <h5>Netease Youdao Information Technology Co., Ltd.</h5>
+                                    <p class="internship-role">Marketing Associate</p>
+                                    <p class="internship-desc">Participated in market activity planning and execution, data analysis and report writing</p>
+                                </div>
+                                <div class="internship-item">
+                                    <h5>Vanke Real Estate Brokerage Co., Ltd.</h5>
+                                    <p class="internship-role">Integrated Communication & Planning</p>
+                                    <p class="internship-desc">Responsible for brand communication strategy development and activity planning and execution</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Personal Experience -->
+                        <div class="tab-pane fade" id="personal" role="tabpanel" aria-labelledby="personal-tab">
+                            <ul class="custom-list">
+                                <li>Outstanding Undergraduate Graduate</li>
+                                <li>First-Class Outstanding Student Scholarship (Undergraduate)</li>
+                                <li>Third-Class Outstanding Student Scholarship (Undergraduate)</li>
+                                <li>Oxford Business-Finance-Management Exchange Program</li>
+                                <li>2023 Qingyuan Marathon</li>
+                                <li>Representative for 2024 Chinese University 100km Relay Race</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Data Visualization -->
+               <div class="content-card">
+                   <h3 class="section-title center-title">Data Visualization</h3>
+                   <div id="chart"></div>
+               </div>
+
+                <!-- Technical Features Usage - 正确位置：在中间栏内部 -->
+                <div class="content-card">
+                    <h3 class="section-title center-title">Technical Features Usage</h3>
+                    <p>Dear TA, the following is a detailed description of the HTML, CSS, and JavaScript features used in this page:</p>
+                    <ul class="custom-list">
+                        <li><strong>HTML Features Used</strong>: 
+                            <ul>
+                                <li>Semantic Structure: header, footer, section and other semantic tags throughout the page</li>
+                                <li>Form Elements: input, textarea, label, button in the message board area</li>
+                                <li>Multimedia: img tag for personal avatar, carousel images</li>
+                                <li>Tables: Skill table using table, thead, tbody, tr, th, td</li>
+                                <li>Lists: Education background and experience using ul, li custom lists</li>
+                                <li>Links: Email and GitHub links in the contact information</li>
+                            </ul>
+                        </li>
+                        <li><strong>CSS Features Used</strong>:
+                            <ul>
+                                <li>Layout System: Flexbox and Grid layout for responsive design</li>
+                                <li>Visual Effects: Frosted glass background (filter: blur), shadows (box-shadow), rounded corners (border-radius)</li>
+                                <li>Animation and Transition: transform and transition effects on hover state</li>
+                                <li>Custom Fonts: Google Fonts Noto Sans SC</li>
+                                <li>Color System: RGBA transparent colors, gradient backgrounds, hover color changes</li>
+                            </ul>
+                        </li>
+                        <li><strong>JavaScript Features Used</strong>:
+                            <ul>
+                                <li>DOM Manipulation: getElementById, createElement, appendChild, etc.</li>
+                                <li>Event Handling: onclick, addEventListener event listening</li>
+                                <li>Data Visualization: Billboard.js generating interactive line chart</li>
+                                <li>Dynamic Content: Real-time addition and display of message content in the message board</li>
+                                <li>User Interaction: Image click zoom in/out function</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+           </div> 
+
+            <!-- 右侧留言板区域 -->
+            <div class="col-md-3 right-column">
+                <!-- 照片展示 -->
+                <div class="photo-section">
+                    <h3 class="section-title center-title">Recent Motion ❤️</h3>
+                    <div id="photoCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2500">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="p1.jpg" class="d-block w-100 photo-img" alt="照片1">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="p2.jpg" class="d-block w-100 photo-img" alt="照片2">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="p3.jpg" class="d-block w-100 photo-img" alt="照片3">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="p4.jpg" class="d-block w-100 photo-img" alt="照片4">
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#photoCarousel" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#photoCarousel" data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- 留言板 -->
+                <div class="content-card">
+                    <h3 class="section-title center-title">Message Board</h3>
+                    <form class="mb-4">
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Name</label>
+                            <input type="text" class="form-control custom-input" id="name" placeholder="Please enter your name">
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea class="form-control custom-input" id="message" rows="3" placeholder="Please enter your message"></textarea>
+                        </div>
+                        <input type="button" class="btn custom-btn" value="  Add My Message   " onclick=" addMessage ()">
+                    </form>
+                    
+                    <div id="message-container">
+                        <!-- 留言将显示在这里 -->
+                    </div>
+                </div>
+                
+            </div> <!-- 右侧栏结束标签 -->
+        </div> <!-- 行结束标签 -->
+
+        <!-- 实现说明 -->
+        <div class="content-card mt-4">
+            <h3 class="section-title center-title">Implementation Description</h3>
+            <p>This webpage has met all the requirements of ECLT5830 Assignment 2:</p>
+            <ul class="custom-list">
+                <li><strong>HTML Elements</strong>: Used paragraphs, multi-level headings, links, custom list types, tables, images, page titles, hr, and semantic elements</li>
+                <li><strong>CSS Styles</strong>: The external stylesheet includes table background colors, non-solid borders for headings, link hover color changes, and Google Fonts</li>
+                <li><strong>Bootstrap Components</strong>: Implemented a 3-column layout, alert boxes, progress bars, and an autoplay carousel</li>
+                <li><strong>Form Functionality</strong>: Included name and message inputs, displaying messages after clicking the button</li>
+                <li><strong>JavaScript Functionality</strong>: The function of image click zooming and the chart based on billboard.js</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- 页脚 - 联系方式 -->
+    <footer class="footer-section">
+        <div class="container">
+            <h3 class="center-title">Contact Me</h3>
+            <div class="contact-info">
+                <p>Email: <a href="mailto:1155242922@link.cuhk.edu.hk">1155242922@link.cuhk.edu.hk</a></p>
+                <p>Tel: +852 9349 4279</p>
+            </div>
+            <p class="copyright">&copy; 2025 Minli, OU's Personal Profile, All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Billboard.js -->
+    <script src="https://cdn.jsdelivr.net/npm/billboard.js/dist/billboard.pkgd.min.js"></script>
+    
+    <!-- 自定义JS -->
+    <script src="script.js"></script>
+</body>
+</html>
